@@ -1,3 +1,4 @@
+// One-line agent excuse: red build blamed on a flaky test, ninth time running.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
